@@ -43,4 +43,3 @@ Prompts are evaluated on:
 - Microsoft Copilot
 - Azure AI tools
 
-Only tools actually used should be listed here.
